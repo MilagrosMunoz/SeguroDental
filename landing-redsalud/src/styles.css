@@ -1,0 +1,30 @@
+body {
+  font-family: 'Inter', system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+  font-size: 14.5px;
+  color: #1f2937;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  padding-top: 3em;
+}
+
+h1, h2, h3 
+{
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+p {
+  color: #4b5563;
+}
+
+
+@media screen and (max-width: 760px)
+{
+
+	body 
+	{
+		font-size:12px;
+		padding-top: 4em;
+	}
+}

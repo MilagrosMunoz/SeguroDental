@@ -1,0 +1,210 @@
+.center
+{
+	  width: 80em;
+    margin: 0 auto;
+}
+.center-full
+{
+	  width: 95%;
+    margin: 0 auto;
+}
+#container-module-faq
+{
+	width: 100%;
+    padding: 5em 0;
+	background: radial-gradient(circle,rgba(13, 127, 251, 1) 0%, rgba(15, 91, 171, 1) 100%);
+}
+.row-faq
+{
+    width: 100%;
+}
+.icon-fag img
+{
+    width: 2.5em;
+    height: auto;
+    margin-right: 0.5em;
+}
+
+.title-faq h2
+{
+    font: 2.375em/1em Georama-Bold, sans-serif;
+    color: #fff;	
+    margin-bottom: 2.5em;
+    text-align: center;
+    position: relative;
+}
+.title-faq h2:before 
+{
+    content: "";
+    position: absolute;
+    bottom: -20px;
+    width: 3.9em;
+    height: 3px;
+    background: #fff;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+}
+.groups-faq
+{
+    width: 70%;
+    margin: 0 auto;
+}
+.column-faq 
+{
+    cursor: pointer;
+    margin-bottom: 1.2em;
+    padding: 1.8em 2em;
+    background: #fff;
+    border-radius: 1em;
+    transition: all 0.3s ease;
+    border: 2px solid transparent;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+.column-faq:hover 
+{
+    box-shadow: 0 8px 25px rgba(13, 127, 251, 0.25);
+    transform: translateY(-3px);
+    border-color: #0DBFF2;
+}
+.column-faq .title-faq 
+{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 0;
+}
+.column-faq .title-faq::after 
+{
+    content: '+';
+    font-size: 2.2em;
+    color: #0D7FFB;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    margin-left: 1em;
+    line-height: 0.8;
+    min-width: 30px;
+    text-align: center;
+}
+.column-faq h3 
+{
+    font: 1.3em/1.4em Georama-Bold, sans-serif;
+    color: #333;
+    margin: 0;
+    flex: 1;
+    transition: color 0.3s ease;
+}
+.column-faq .text-faq 
+{
+    margin-top: 1.2em;
+    padding-top: 1.2em;
+    border-top: 2px solid #e8f4fd;
+    animation: slideDown 0.3s ease;
+}
+.column-faq p 
+{
+    font: 1.1em/1.7em Georama-Regular, sans-serif;
+    color: #666;
+    margin: 0;
+}
+
+.column-faq .title-faq::after 
+{
+    content: '+';
+    font-size: 2.2em;
+    color: #0D7FFB;
+    font-weight: bold;
+    transition: all 0.3s ease;
+    margin-left: 1em;
+    line-height: 0.8;
+    min-width: 30px;
+    text-align: center;
+}
+
+.column-faq.active .title-faq::after 
+{
+    content: '−';
+}
+
+@keyframes slideDown {
+    from {
+        opacity: 0;
+        transform: translateY(-10px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@media screen and (max-width: 1760px)
+{
+	body 
+	{
+		font-size:13.5px;
+	}
+	
+}
+
+@media screen and (max-width: 1400px)
+{
+
+	body 
+	{
+		font-size:12.5px;
+	}
+	
+}
+
+@media screen and (max-width: 1100px)
+{
+
+	body 
+	{
+		font-size:9px;
+	}
+	.center 
+	{
+		width: 85% !important;
+	}
+	
+}
+
+@media screen and (max-width: 760px)
+{
+
+	body 
+	{
+		font-size:12px;
+		padding-top: 6em;
+	}
+	.center 
+	{
+		width: 90% !important;
+	}
+	.center-full 
+	{
+		width: 95% !important;
+	} 
+    .title-faq h2
+    {
+        font: 1.75em/1em Georama-Bold, sans-serif;;
+    }
+    .groups-faq
+    {
+        width: 100%;
+    }
+
+} 
+
+@media screen and (max-width: 370px)
+{
+
+	body 
+	{
+		font-size:10px;
+	}
+	
+	
+}

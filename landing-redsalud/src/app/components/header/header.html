@@ -1,0 +1,38 @@
+<div id="container-module-header">
+    <div class="center">
+        <div class="row-header">
+            <div class="column-logoHeader">
+                <a href=""><img src="img/logoredsalud.png" alt="Logo RedSalud"/></a>
+            </div>
+            <button 
+                class="menu-toggle" 
+                [class.active]="menuOpen"
+                [attr.aria-expanded]="menuOpen"
+                [attr.aria-label]="menuOpen ? 'Cerrar menú' : 'Abrir menú'"
+                (click)="toggleMenu()">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+            <div class="column-linkHeader" [class.open]="menuOpen">
+                <div class="menu-header">
+                    <a (click)="scrollToSection('container-module-banner')">Inicio</a>
+                    <a (click)="scrollToSection('container-module-benefits')">Beneficios</a>
+                    <a (click)="scrollToSection('container-module-planes')">Planes</a>
+                    <a (click)="scrollToSection('container-module-como-usar')">Cómo usar tu seguro</a>
+                    <a (click)="scrollToSection('container-module-faq')">Preguntas frecuentes</a>
+                    <a (click)="scrollToSection('container-module-contact')">Contacto</a>
+                </div>
+                <div class="mobile-social">
+                    <h3>Síguenos</h3>
+                    <div class="social-links">
+                        <a href="#" target="_blank"><img src="img/linkedin.png" alt=""></a>
+                        <a href="#" target="_blank"><img src="img/facebook.png" alt=""></a>
+                        <a href="#" target="_blank"><img src="img/instagram.png" alt=""></a>
+                        <a href="#" target="_blank"><img src="img/twitter.png" alt=""></a>
+                    </div>
+                </div>
+            <div class="menu-overlay" [class.active]="menuOpen" (click)="toggleMenu()"></div>
+        </div>
+    </div>
+</div>

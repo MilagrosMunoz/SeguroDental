@@ -1,0 +1,229 @@
+.center
+{
+	width: 80em;
+    margin: 0 auto;
+}
+.center-full
+{
+	width: 95%;
+    margin: 0 auto;
+}
+#container-module-como-usar
+{
+	width: 100%;
+    padding: 5em 0;
+	background: linear-gradient(135deg, #f5f7fa 0%, #e8eef3 100%);
+}
+.row-como-usar
+{
+    width: 100%;
+}
+.title-como-usar h2
+{
+    font: 2.375em/1em Georama-Bold, sans-serif;
+    color: #0D7FFB;	
+    margin-bottom: 3em;
+    text-align: center;
+    position: relative;
+}
+.title-como-usar h2:before 
+{
+    content: "";
+    position: absolute;
+    bottom: -20px;
+    width: 3.9em;
+    height: 3px;
+    background: #0D7FFB;
+    left: 0;
+    right: 0;
+    margin: 0 auto;
+}
+.groups-como-usar
+{
+    width: 100%;
+    display: flex;
+    flex-flow: row wrap;
+    justify-content: space-between;
+    position: relative;
+}
+.column-como-usar
+{
+	width: 26%;
+    background: #fff;
+    border-radius: 1em;
+    padding: 2em 1.5em;
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+    transition: all 0.3s ease-in-out;
+    position: relative;
+    z-index: 1;
+}
+.column-como-usar:hover
+{
+    transform: translateY(-10px);
+    box-shadow: 0 8px 20px rgba(13, 127, 251, 0.2);
+}
+.column-como-usar:not(:last-child)::after
+{
+    content: "";
+    position: absolute;
+    top: 8em;
+    right: -12%;
+    width: 0;
+    height: 0;
+    border-top: 15px solid transparent;
+    border-bottom: 15px solid transparent;
+    border-left: 25px solid #0D7FFB;
+    z-index: 2;
+}
+.column-como-usar:not(:last-child)::before
+{
+    content: "";
+    position: absolute;
+    top: 9em;
+    right: -10%;
+    width: 8%;
+    height: 3px;
+    background: #0D7FFB;
+    z-index: 1;
+}
+.box-como-usar
+{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    flex-direction: column;
+    margin-bottom: 1.5em;
+    position: relative;
+}
+.box-como-usar span
+{
+    font: 2.5em/1em Georama-Bold, sans-serif;
+    color: #fff;
+    background: #0D7FFB;
+    width: 2em;
+    height: 2em;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-bottom: 1em;
+    box-shadow: 0 4px 12px rgba(13, 127, 251, 0.3);
+    position: relative;
+    z-index: 2;
+}
+.box-como-usar img
+{
+    width: 4em;
+    height: 4em;
+    margin: 0;
+}
+.column-como-usar p
+{
+    font: 1.2em/1.4em Georama-Bold, sans-serif;
+    color: #6c757d;
+    text-align: center;
+    margin: 0;
+}
+.column-como-usar:nth-child(1) .box-como-usar span
+{
+    background: #0D7FFB;
+}
+.column-como-usar:nth-child(2) .box-como-usar span
+{
+    background: #0DBFF2;
+}
+.column-como-usar:nth-child(3) .box-como-usar span
+{
+    background: #0F5BAB;
+}
+
+
+
+
+@media screen and (max-width: 1760px)
+{
+	body 
+	{
+		font-size:13.5px;
+	}
+	
+}
+
+@media screen and (max-width: 1400px)
+{
+
+	body 
+	{
+		font-size:12.5px;
+	}
+	
+}
+
+@media screen and (max-width: 1100px)
+{
+
+	body 
+	{
+		font-size:9px;
+	}
+	.center 
+	{
+		width: 85% !important;
+	}
+	
+}
+
+@media screen and (max-width: 760px)
+{
+
+	body 
+	{
+		font-size:12px;
+		padding-top: 6em;
+	}
+	.center 
+	{
+		width: 90% !important;
+	}
+	.center-full 
+	{
+		width: 95% !important;
+	} 
+	.title-como-usar h2
+	{
+		font: 1.75em/1em Georama-Bold, sans-serif;;
+	}
+	.column-como-usar
+	{
+		width: 100%;
+		margin-bottom: 1em;
+	}
+    .column-como-usar:not(:last-child)::after
+    {
+        display: none;
+    }
+    .column-como-usar:not(:last-child)::before
+    {
+        display: none;
+    }
+	.column-planes:nth-child(2)::before
+    {
+        font: 1.2em/1em Georama-Bold, sans-serif;
+    }
+
+
+} 
+
+@media screen and (max-width: 370px)
+{
+
+	body 
+	{
+		font-size:10px;
+	}
+	
+	
+}

@@ -1,0 +1,81 @@
+<div id="container-module-faq">
+  <div class="center">
+    <div class="row-faq">
+      <div class="title-faq">
+         <h2>Preguntas Frecuentes</h2>
+      </div>
+      <div class="groups-faq">
+        <div class="column-faq" [class.active]="openFaqIndex === 0" (click)="toggleFaq(0)">
+          <div class="title-faq">
+            <div class="icon-fag">
+              <img src="img/icon-faq.png" alt="">
+            </div>
+            <h3>¿Cómo funciona el Seguro Dental RedSalud?</h3>
+          </div>
+          <div class="text-faq" *ngIf="openFaqIndex === 0">
+            <p>El Seguro Dental RedSalud te permite acceder a una amplia red de clínicas y especialistas dentales.
+              Solo debes presentar tu identificación al momento de la atención, pagar el copago correspondiente
+              y la bonificación se aplica de forma inmediata, sin necesidad de reembolsos ni trámites posteriores.</p>
+          </div>
+        </div>
+        <div class="column-faq" [class.active]="openFaqIndex === 1" (click)="toggleFaq(1)">
+          <div class="title-faq">
+            <div class="icon-fag">
+              <img src="img/icon-faq.png" alt="">
+            </div>
+            <h3>¿Puedo atenderme en cualquier sede?</h3>
+          </div>
+          <div class="text-faq" *ngIf="openFaqIndex === 1">
+            <p>Sí. Puedes atenderte en cualquiera de las clínicas y centros dentales que forman parte de la red RedSalud,
+              a nivel nacional. Esto te da flexibilidad para elegir la sede más cercana o conveniente,
+              manteniendo siempre los mismos beneficios y cobertura del seguro.</p>
+          </div>
+        </div>
+        <div class="column-faq" [class.active]="openFaqIndex === 2" (click)="toggleFaq(2)">
+          <div class="title-faq">
+            <div class="icon-fag">
+              <img src="img/icon-faq.png" alt="">
+            </div>
+            <h3>¿Tiene carencia?</h3>
+          </div>
+          <div class="text-faq" *ngIf="openFaqIndex === 2">
+            <p>No. El Seguro Dental RedSalud no tiene período de carencia, por lo que puedes utilizar
+              tus beneficios desde el primer día de vigencia. Esto incluye atenciones preventivas,
+              diagnósticos y tratamientos según el plan contratado.</p>
+          </div>
+        </div>
+        <div class="column-faq" [class.active]="openFaqIndex === 3" (click)="toggleFaq(3)">
+          <div class="title-faq">
+            <div class="icon-fag">
+              <img src="img/icon-faq.png" alt="">
+            </div>
+            <h3>¿Es necesario hacer trámites?</h3>
+          </div>
+          <div class="text-faq" *ngIf="openFaqIndex === 3">
+            <p>No es necesario realizar trámites adicionales. La atención es directa en las clínicas RedSalud,
+              sin papeleos ni solicitudes previas. El sistema valida tu cobertura en línea,
+              facilitando una experiencia rápida, simple y sin complicaciones.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</div>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

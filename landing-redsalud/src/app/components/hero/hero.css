@@ -1,0 +1,236 @@
+.center
+{
+	width: 80em;
+    margin: 0 auto;
+}
+.center-full
+{
+	width: 95%;
+    margin: 0 auto;
+}
+#container-module-banner
+{
+	width: 100%;
+	height: 45em;
+	background: radial-gradient(circle,rgba(13, 127, 251, 1) 0%, rgba(15, 91, 171, 1) 100%);
+	position: relative;
+}
+.row-banner
+{
+    position: absolute;
+    top: 0;
+    width: 80em;
+    height: 100%;
+    margin: 0 auto;
+    left: 0;
+    right: 0;
+	overflow: hidden;
+	
+	display: flex;
+	flex-flow: row wrap;
+	justify-content: space-between;
+    align-items: center;
+}
+.column-text
+{
+	width: 45%;
+}
+.column-text h1
+{
+    font: 4.375em/1.2em Arial, sans-serif;;
+    color: #fff;	
+    margin-bottom: 0.5em;	
+}
+.column-text p
+{
+    font: 1.27em/1.4em Georama-Bold, sans-serif;;
+    color: #fff;		
+}
+.column-image
+{
+    width: 50%;
+    height: 50em;
+    border-radius: 0.5em;
+    overflow: hidden;
+    max-width: 100%;
+}
+.column-image img 
+{
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+    object-position: center;
+}
+.btn-banner a 
+{
+    font: 1.23em / 1em Georama-Bold, sans-serif;;
+    color: #fff;
+    padding: 0.85em 1.5em;
+    display: table;
+	transition: all 0.35s ease-in-out;
+    margin-top: 1em;
+    border-radius: 0.5em;
+    text-decoration: none;
+    border:1px solid #fff;
+}
+.btn-banner a:hover
+{
+    background: #0DBFF2;
+}
+
+
+@media screen and (max-width: 1760px)
+{
+	body 
+	{
+		font-size:13.5px;
+	}
+	#container-module-banner
+	{
+		height: auto;
+		min-height: 40em;
+		padding: 2em 0;
+	}
+}
+
+@media screen and (max-width: 1400px)
+{
+	body 
+	{
+		font-size:12.5px;
+	}
+	#container-module-banner
+	{
+		min-height: 38em;
+	}
+	.column-text h1
+	{
+		font-size: 3.8em;
+	}
+	.column-image
+	{
+		height: 44em;
+	}
+}
+
+@media screen and (max-width: 1100px)
+{
+	body 
+	{
+		font-size:9px;
+	}
+	.center 
+	{
+		width: 85% !important;
+	}
+	#container-module-banner
+	{
+		min-height: 35em;
+	}
+	.column-text h1
+	{
+		font-size: 4em;
+	}
+	.column-image
+	{
+		height: 20em;
+	}
+}
+
+@media screen and (max-width: 760px)
+{
+	body 
+	{
+		font-size:12px;
+		padding-top: 6em;
+	}
+	.center 
+	{
+		width: 90% !important;
+	}
+	.center-full 
+	{
+		width: 95% !important;
+	}
+	#container-module-banner
+	{
+		height: auto;
+		min-height: auto;
+		padding: 2em 0;
+	}
+	.row-banner
+	{
+		width: 100%;
+		flex-direction: column-reverse;
+		position: relative;
+		padding: 1em 0;
+	}
+	.column-text
+	{
+		width: 100%;
+		text-align: center;
+		margin-top: 1.5em;
+	}
+	.column-image
+	{
+		width: 100%;
+		height: 18em;
+		max-height: 300px;
+	}
+	.column-image img
+	{
+		object-position: center;
+	}
+	.column-text h1
+	{
+		font: 1.75em/1em Arial, sans-serif;
+		padding: 0 0.7em;
+		margin-bottom: 0.8em;
+	}
+	.column-text p
+	{
+		padding: 0 1em;
+		font-size: 1.1em;
+		line-height: 1.4em;
+	}
+	.btn-banner 
+	{
+		padding: 0 1em;
+		display: flex;
+		justify-content: center;
+	}
+	.btn-banner a
+	{
+		display: inline-block;
+		font-size: 1.1em;
+		padding: 0.85em 2em;
+	}
+}
+
+@media screen and (max-width: 370px)
+{
+	body 
+	{
+		font-size:10px;
+	}
+	.column-image
+	{
+		height: 15em;
+		max-height: 250px;
+	}
+	.column-text h1
+	{
+		font-size: 1.5em;
+		padding: 0 0.5em;
+	}
+	.column-text p
+	{
+		font-size: 1em;
+		padding: 0 0.8em;
+	}
+	.btn-banner a
+	{
+		font-size: 1em;
+		padding: 0.75em 1.5em;
+	}
+}
